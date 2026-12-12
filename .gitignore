@@ -1,2 +1,5 @@
 # Local working notes (brainstorm, scratch). Not product docs.
 .notes/
+
+# Exported user data: never commit (public repo).
+sport-export-*.json
