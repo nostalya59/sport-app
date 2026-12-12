@@ -158,6 +158,8 @@ Computed each time from the workouts, never stored.
 - On each push and pull request: `pnpm typecheck`, `pnpm lint`,
   `pnpm test`, `pnpm build`.
 - On `main`: deploy `dist/` to GitHub Pages (official Pages actions).
+- URL: `https://nostalya59.github.io/sport-app/`. The app lives under
+  `/sport-app/`: Vite `base` and the PWA `scope` / `start_url` use it.
 - The repo is public: never commit exports or personal notes.
 - A new version reaches the iPhone the next time the app starts (service
   worker update). The app shows « Nouvelle version disponible » and a
